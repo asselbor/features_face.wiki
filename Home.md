@@ -14,9 +14,9 @@ Work with the libraryOpenFace (https://github.com/TadasBaltrusaitis/OpenFace)
 					            ###          |           ###
 					            #############|##############
 					                         |
-						                    |
-						                    |
-						                    |
+						                     |
+						                     |
+						                     |
 					                         | y positive
 
 
