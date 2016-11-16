@@ -11,8 +11,8 @@ Work with the libraryOpenFace (https://github.com/TadasBaltrusaitis/OpenFace)
 		                        ############################
 			x positive          ###                      ###
 		    --------------------###       web+cam        ### z positive pointing at you
-					###          |           ###
-					#############|##############
+					          ###          |           ###
+					          #############|##############
 					             |
 						     |
 						     |
