@@ -8,8 +8,8 @@ Work with the libraryOpenFace (https://github.com/TadasBaltrusaitis/OpenFace)
 
 
 									   (watching you)
-					############################
-			x positive  	###                      ###
+		                        ############################
+			x positive      ###                      ###
 		    --------------------###       web+cam        ### z positive pointing at you
 					###          |           ###
 					#############|##############
